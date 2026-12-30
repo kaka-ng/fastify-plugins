@@ -94,7 +94,7 @@
     "cross-env": "^10.1.0",
     "eslint": "^9.39.2",
     "fastify": "^5.0.0",
-    "formidable": "^3.5.4",
+    "formidable": "^3.5.6",
     "neostandard": "^0.12.2",
     "rimraf": "^6.1.6",
     "ts-node": "^10.9.2",
